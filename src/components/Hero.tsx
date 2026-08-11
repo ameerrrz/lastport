@@ -79,6 +79,7 @@ function Terminal() {
 
 export function Hero() {
   const typed = useTypewriter(profile.roles);
+  const assetBase = import.meta.env.BASE_URL;
 
   return (
     <section id="home" className="relative flex min-h-screen items-center px-5 pt-28 pb-16 sm:px-8">
@@ -132,12 +133,19 @@ export function Hero() {
               ✉ Get in touch
             </GradientButton>
             <a
-  href="/ameer resume.pdf"
-  download
+  href={`${assetBase}${profile.resume}`}
+  download={profile.resumeDownloadName}
   className="inline-flex items-center rounded-xl bg-cyan-500 px-5 py-3 font-semibold text-white hover:bg-cyan-600 transition"
 >
   📄 Download Resume
 </a>
+            <a
+              href={`${assetBase}${profile.photo}`}
+              download={profile.photoDownloadName}
+              className="inline-flex items-center rounded-xl border border-cyan-400/40 px-5 py-3 font-semibold text-cyan-100 transition hover:border-cyan-300 hover:bg-cyan-400/10"
+            >
+              Download Photo
+            </a>
             <a
               href={profile.linkedin}
               target="_blank"

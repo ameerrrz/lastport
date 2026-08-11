@@ -20,9 +20,10 @@ export const profile = {
     "Proven ability to bridge theoretical architecture with real-world applications — demonstrated through an advanced IoT/Cloud final year project and practical enterprise networking experience.",
   ],
   tagline: "I build software that connects data, devices and the cloud.",
-  photo: "/images/ameerr.jpeg",
-  resume: "/resume/ameer-resume.pdf",
+  photo: "ameer.jpeg",
+  resume: "ameer resume.pdf",
   resumeDownloadName: "Ameer-Muhammed-Resume.pdf",
+  photoDownloadName: "Ameer-Muhammed-Photo.jpeg",
 };
 
 
@@ -319,4 +320,3 @@ export const navLinks = [
   { id: "certifications", label: "Certificates" },
   { id: "contact", label: "Contact" },
 ];
-
